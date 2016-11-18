@@ -8,7 +8,7 @@ interest, and (3) have a BAM or a CRAM file with alignments
 of reads from a PCR-free WGS sample.
 
 The following pages will help you to get started.
- - [Installation] ()
+ - [Installation] (Installation)
  - [Usage] ()
  - [Inputs] ()
  - [Outputs] ()
