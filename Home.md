@@ -9,6 +9,6 @@ of reads from a PCR-free WGS sample.
 
 The following pages will help you to get started.
  - [Installation] (Installation)
- - [Usage] ()
- - [Inputs] ()
- - [Outputs] ()
+ - [Usage] (Usage)
+ - [Inputs] (Inputs)
+ - [Outputs] (Outputs)
