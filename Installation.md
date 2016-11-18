@@ -1,7 +1,8 @@
 Expansion Hunter is designed for Linux and macOS operating systems.
 A compiled binary for the latest release can be downloaded from 
-[here] (). If you wish to build the program from source follow the 
-instructions below.
+[here] (https://github.com/Illumina/ExpansionHunter/releases). If 
+you wish to build the program from source follow the instructions 
+below.
 
 Building from source
 --------------------
