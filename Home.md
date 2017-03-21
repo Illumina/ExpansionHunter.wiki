@@ -6,7 +6,7 @@ or a CRAM file with alignments of reads from a PCR-free
 WGS sample.
 
 The following pages will help you to get started.
- - [Installation] (Installation)
- - [Usage] (Usage)
- - [Inputs] (Inputs)
- - [Outputs] (Outputs)
+ - [Installation](Installation)
+ - [Usage](Usage)
+ - [Inputs](Inputs)
+ - [Outputs](Outputs)
