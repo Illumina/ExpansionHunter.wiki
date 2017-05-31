@@ -1,3 +1,5 @@
+### This page applies to release v2.0.9 and below
+
 Expansion Hunter requires an indexed BAM or a CRAM file containing aligned reads from a PCR-free WGS sample, a FASTA file with a reference genome assembly (which must be identical to the one used for aligning the reads), and repeat specification files ([see here](Inputs)).
 
 Expansion Hunter outputs a VCF file and a JSON file describing repeat alleles and a log file with alignments of spanning and flanking reads and sequences of in-repeat reads. The VCF and JSON files are largely equivalent, but the JSON file may be easier to parse programmatically. Here is
