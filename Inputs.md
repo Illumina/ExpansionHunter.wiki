@@ -1,3 +1,5 @@
+### This page applies to release v2.0.9 and below
+
 Repeat specification files
 --------------------------
 
