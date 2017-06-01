@@ -62,19 +62,22 @@ of size 349.
 JSON output
 -----------
 
-Each repeat region is represented by a JSON object. Here is the list of names contained in each object and their description.
+Each repeat region is represented by a JSON object. Here is the list 
+of fields contained in each object and their description.
 
- - `RepeatId` a unique string identifier of the repeat region
- - `TargetRegion` 1-based coordinates of the repeat region in the reference, specified by `chrom:start-end`
- - `AnchoredIrrCount` the number of in-repeat reads anchored by their mates to the repeat region
- - `OffTargetRegionIrrCounts` an object consisting of region/count pairs. The count gives the number of in-repeat read pairs that were found in the corresponding region
- - `UnalignedIrrCount` the number in-repeat reads found in the unaligned section of the BAM/CRAM file
- - `IrrCount` the total number of identified in-repeat reads
- - `RepeatSizes` contains objects describing individual repeat alleles; each allele object provides the following information
-   - `Size` the number of repeat units that the repeat spans
-   - `Source` the type of reads that support the allele; can be `SPANNING`, `FLANKING`, or `INREPEAT`
-   - `NumSupportingReads` the number of reads that support the allele
-   - `CI` confidence interval for the `Size`; only provided for `FLANKING` and `INREPEAT` alleles
+ Field             | Description
+-------------------|---------------------------------------------------------
+ RepeatId          | A unique string identifier of the repeat region
+ TargetRegion      | 1-based coordinates of the repeat region in the reference, specified by `chrom:start-end`
+ RepeatUnit        | The unit of the repeat
+ Genotype          | Repeat genotype; a pair of repeat sizes separated by `/` for diploid chromosomes and a single repeat size for haploid chromosomes
+ GenotypeCi        | Confidence interval for the size of each repeat allele
+ GenotypeSupport   | The number of spanning, flanking, and in-repeat reads (in this order) consistent with each repeat allele
+ IrrCount          | The total number of identified in-repeat reads
+ AnchoredIrrCount  | The number of in-repeat reads anchored by their mates to the repeat region
+ OffTargetRegionIrrCounts | Is an object consisting of region/count pairs with each count giving the number of in-repeat reads found in the corresponding region
+ UnalignedIrrCount | The number in-repeat reads found in the unaligned section of the BAM/CRAM file
+ RepeatSizes       | Describes the type of the reads (`Source`), their number (`NumSupportingReads`), and how many repeat units they contain (`Size`); for flanking reads, `NumSupportingReads` gives the size of the longest flanking read identified
 
 The log file
 ------------
