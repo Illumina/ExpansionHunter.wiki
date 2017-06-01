@@ -41,10 +41,10 @@ while the sequences adjacent to the left and right sides of the repeat do not
 end and start (respectively) with the repeat unit hexamer:
 ```bash
   $ samtools faidx hg19_ref.fa chr9:27573507-27573526
-    >chr9:27573527-27573544
+    >chr9:27573507-27573526
     gcccgccccgaccacgcccc
 
   $ samtools faidx hg19_ref.fa chr9:27573545-27573564
-    >chr9:27573527-27573544
+    >chr9:27573545-27573564
     TAGCGCGCGACTCCTGAGTT
 ```
