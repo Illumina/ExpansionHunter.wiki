@@ -1,5 +1,3 @@
-### This page applies to release v2.0.9 and below
-
 Expansion Hunter is designed for Linux and macOS operating systems.
 A compiled binary for the latest release can be downloaded from 
 [here](https://github.com/Illumina/ExpansionHunter/releases). If 
